@@ -4,10 +4,16 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
+    <parent>
+        <groupId>org.summerboot</groupId>
+        <artifactId>jexpress-starter-parent</artifactId>
+        <version>2.8.3</version>
+    </parent>
+
     <packaging>jar</packaging>
     <groupId>org.jexpress.mockservice</groupId>
     <artifactId>MockService</artifactId>
-    <version>1.2.0</version>
+    <version>1.2.3</version>
     <name>Hello Summer - MockService ${project.version}</name>
     <url>https://github.com/SummerBootFramework/jExpressDemo-HelloSummer</url>
 
@@ -26,40 +32,19 @@
         <maven-dependency.version>3.11.0</maven-dependency.version>
         <maven-jar.version>3.5.1</maven-jar.version>
         <maven-resources.version>3.5.0</maven-resources.version>
-        <swagger-maven.version>2.2.55</swagger-maven.version>
-        <maven-surefire.version>3.6.1</maven-surefire.version>
-        <maven-failsafe.version>3.6.1</maven-failsafe.version>
-        <testng.version>7.12.0</testng.version>
-        <jexpress.version>2.8.1</jexpress.version>
+        <swagger-maven.version>2.2.56</swagger-maven.version>
+        <maven-surefire.version>3.7.0</maven-surefire.version>
+        <maven-failsafe.version>3.7.0</maven-failsafe.version>
 
         <!-- application dependencies-->
-        <graalvm.version>25.5.5.0.3</graalvm.version>
+        <graalvm.version>25.6.5.1</graalvm.version>
     </properties>
 
     <dependencies>
         <!-- https://mvnrepository.com/artifact/org.summerboot/jexpress -->
         <dependency>
             <groupId>org.summerboot</groupId>
-            <artifactId>jexpress</artifactId>
-            <version>${jexpress.version}</version>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.freemarker</groupId>
-                    <artifactId>*</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>com.openhtmltopdf</groupId>
-                    <artifactId>*</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>com.zaxxer</groupId>
-                    <artifactId>*</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>com.google.protobuf</groupId>
-                    <artifactId>*</artifactId>
-                </exclusion>
-            </exclusions>
+            <artifactId>jexpress-starter</artifactId>
         </dependency>
 
         <!-- Source: https://mvnrepository.com/artifact/org.graalvm.js/js -->
@@ -81,7 +66,6 @@
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
-            <version>${testng.version}</version>
             <scope>test</scope>
         </dependency>
     </dependencies>

@@ -123,7 +123,7 @@ public class Utils {
                 .issuer("MockService")
                 .subject(userId);
         builder.audience().add(groupNames);
-        return JwtUtil.createJWT(AuthConfig.cfg.getJwtSigningKey(), builder, Duration.ofMinutes(ttlMinutes));
+        return JwtUtil.createJWT(builder, Duration.ofMinutes(ttlMinutes));
     }
 
     private static final String FUNCTION_NAME = "requestRouter";

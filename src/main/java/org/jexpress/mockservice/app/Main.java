@@ -23,7 +23,7 @@ import org.summerboot.jexpress.boot.SummerApplication;
 /**
  * @author Changski Tie Zheng Zhang 张铁铮, 魏泽北, 杜旺财, 杜富贵
  */
-@Version(value = "MockService1.2.0")
+@Version(value = "MockService v1.2.3")
 public class Main {
 
     public static void main(String[] args) {
